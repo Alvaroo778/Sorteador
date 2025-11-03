@@ -1,0 +1,58 @@
+Operadores Aritmeticos:
++ -> Adição
+- -> Subtração
+/ -> Divisão
+* -> Multiplicação
+% -> Resto
+++ -> Icremento
+-- -> Decremento
+** -> Exponencial 
+
+Operadores de Atribuição:
+= -> Atribuição
++= -> Subtração
+/= -> Divisão
+*= -> Multiplicação
+%= *> Resto
+
+Operadores de Comparação:
+== -> Igual / Compara o valor, mas não o tipo
+=== -> TOTALMENTE Igual / Compara o valor do tipo
+
+
+!= -> Diferente / Ele Compara o valor, mas não o tipo
+!== -> TOTALMENTE Diferente / Compara valor do tipo
+
+Operadores de Comparação pt2:
+> -> Maior
+< -> Menor
+
+>= -> Maior Igual
+<= -> Menor Igual
+
+Operadores Logicos:
+&& -> E -> Pessoa Exigente
+    True && True = True
+    True && False = False
+    False && False = False
+
+|| -> Ou -> Tanto Faz
+    True && True = True
+    True && False = True
+    False && False = False
+
+! -> Negação:
+    !True = False
+    !False = True
+
+Operadores Type of e Delet:
+    typeof -> Tipo do dado
+    Delete
+
+IF(SE)
+ELSE(SE NÃO CAI AQUI)
+Else If 
+
+Operadores Ternário
+? if (se)
+: else (se não)
